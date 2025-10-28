@@ -25,7 +25,7 @@
   backface-visibility: hidden;
 }
 
-/* ✅ Mobile-First Responsive Design */
+/* ✅ Mobile-First Responsive Design - PERFORMANCE OPTIMIZED */
 @media (max-width: 768px) {
   .gallery-item:hover {
     transform: translateY(-8px) scale(1.01);
@@ -40,6 +40,19 @@
   .lightbox-close {
     min-width: 44px;
     min-height: 44px;
+  }
+  
+  /* ✅ MOBILE PERFORMANCE OPTIMIZATION - Reduce animations */
+  .animate-float-advanced,
+  .gallery-item:hover .gallery-image {
+    animation: none !important;
+    transform: none !important;
+  }
+  
+  /* ✅ Simplify hover effects on mobile */
+  .hover-lift:hover {
+    transform: none;
+    box-shadow: none;
   }
 }
 
@@ -166,16 +179,6 @@
   50% { box-shadow: 0 0 20px rgba(59, 130, 246, 0.8), 0 0 30px rgba(59, 130, 246, 0.6); }
 }
 
-@keyframes typewriter {
-  from { width: 0; }
-  to { width: 100%; }
-}
-
-@keyframes blink {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0; }
-}
-
 @keyframes gradient-shift {
   0%, 100% { background-position: 0% 50%; }
   50% { background-position: 100% 50%; }
@@ -198,13 +201,6 @@
   animation: pulse-glow 2s ease-in-out infinite;
 }
 
-.animate-typewriter {
-  overflow: hidden;
-  border-right: 2px solid #0066cc;
-  white-space: nowrap;
-  animation: typewriter 3s steps(40) 1s both, blink 0.8s infinite;
-}
-
 /* ✅ Keep all your existing hover effects */
 .hover-lift {
   transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -220,7 +216,6 @@
 }
 
 /* ✅ Continue with all your existing CSS below... */
-/* [REST OF YOUR EXISTING CSS REMAINS EXACTLY THE SAME] */
 
 .stagger-animate > * {
   opacity: 0;
@@ -250,4 +245,3 @@
   }
 }
 
-/* [CONTINUE WITH ALL YOUR EXISTING GALLERY, LIGHTBOX, AND OTHER CSS...] */
