@@ -119,12 +119,9 @@ export default function About() {
               </h1>
 
               {/* ✅ SEO OPTIMIZED DESCRIPTION */}
-              <p className="text-xl text-gray-700 leading-relaxed">
-                ✅ <strong>Renowned IVF and Fertility Specialist</strong> with over <strong>14 years of expertise</strong> in 
-                Assisted Reproductive Technology (ART). <strong>Director & IVF Coordinator</strong> at 
-                <strong> NABH Accredited Hajela Hospital, Bhopal</strong>. Providing advanced 
-                <strong> IVF, ICSI, IUI treatments</strong> with high success rates.
-              </p>
+             <p className="text-xl text-gray-700 leading-relaxed">
+  &quot;✅ Renowned IVF and Fertility Specialist with over 14 years of expertise in Assisted Reproductive Technology (ART). Director &amp; IVF Coordinator at NABH Accredited Hajela Hospital, Bhopal. Providing advanced IVF, ICSI, IUI treatments with high success rates.&quot;
+</p>
 
               {/* Quick Stats - SEO OPTIMIZED */}
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4">
@@ -183,7 +180,7 @@ export default function About() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {qualifications.map((qual, index) => (
-              <div
+              <div    
                 key={index}
                 className="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 group border border-gray-200 animate-fade-in-up"
                 style={{ animationDelay: `${index * 150}ms` }}
@@ -213,8 +210,8 @@ export default function About() {
               Fertility Treatments & <span className="bg-gradient-to-r from-blue-600 to-teal-500 bg-clip-text text-transparent">Specialized Services</span>
             </h2>
             <p className="text-xl text-gray-700 max-w-3xl mx-auto">
-              ✅ Comprehensive fertility treatments and reproductive healthcare services at Hajela Hospital Bhopal
-            </p>
+  &quot;✅ Comprehensive medical education and specialized training in reproductive medicine at Hajela Hospital Bhopal&quot;
+</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -298,10 +295,10 @@ export default function About() {
             <FaHandHoldingHeart className="text-5xl text-blue-600 mx-auto mb-6 animate-pulse" />
             <h2 className="text-3xl font-bold text-gray-900 mb-6">My Mission &amp; Treatment Philosophy</h2>
             <p className="text-lg text-gray-700 leading-relaxed mb-6">
-              "I believe every couple deserves the joy of parenthood. As <strong>Bhopal's leading IVF specialist</strong>, my mission is to provide
+              I believe every couple deserves the joy of parenthood. As <strong>Bhopals leading IVF specialist</strong>, my mission is to provide
               compassionate, evidence-based reproductive care using the <strong>latest advancements in fertility treatments</strong>. 
               At <strong>NABH accredited Hajela Hospital</strong>, we combine medical excellence with
-              emotional support to guide you through your <strong>successful journey to parenthood</strong>."
+              emotional support to guide you through your <strong>successful journey to parenthood</strong>.
             </p>
             <div className="text-right">
               <p className="text-blue-600 font-semibold">- Dr. Supriya Hajela, IVF Specialist Bhopal</p>
