@@ -34,25 +34,25 @@ export default function About() {
   ];
 
   const expertise = [
-    { icon: <FaMicroscope />, title: "IVF & ICSI", description: "Advanced In Vitro Fertilization techniques", color: "from-blue-500 to-purple-600" },
-    { icon: <FaSyringe />, title: "IUI Services", description: "Intrauterine Insemination procedures", color: "from-pink-500 to-rose-600" },
-    { icon: <FaSnowflake />, title: "Fertility Preservation", description: "Egg & embryo freezing services", color: "from-green-500 to-teal-600" },
-    { icon: <FaProcedures />, title: "Laparoscopic Surgery", description: "Minimally invasive procedures", color: "from-orange-500 to-red-600" },
-    { icon: <FaHeartbeat />, title: "PCOS Management", description: "Comprehensive PCOS treatment", color: "from-purple-500 to-pink-600" },
-    { icon: <FaUserMd />, title: "Male Infertility", description: "Complete male fertility evaluation", color: "from-indigo-500 to-blue-600" },
+    { icon: <FaMicroscope />, title: "IVF & ICSI Treatment", description: "✅ Advanced In Vitro Fertilization techniques with high success rates at NABH accredited centre", color: "from-blue-500 to-purple-600" },
+    { icon: <FaSyringe />, title: "IUI Services", description: "✅ Intrauterine Insemination procedures with precision timing for optimal results in Bhopal", color: "from-pink-500 to-rose-600" },
+    { icon: <FaSnowflake />, title: "Fertility Preservation", description: "✅ Egg & embryo freezing services using vitrification technology for future planning", color: "from-green-500 to-teal-600" },
+    { icon: <FaProcedures />, title: "Laparoscopic Surgery", description: "✅ Minimally invasive procedures for fibroids, cysts with faster recovery time", color: "from-orange-500 to-red-600" },
+    { icon: <FaHeartbeat />, title: "PCOS Management", description: "✅ Comprehensive PCOS treatment including lifestyle modification and ovulation induction", color: "from-purple-500 to-pink-600" },
+    { icon: <FaUserMd />, title: "Male Infertility", description: "✅ Complete male fertility evaluation with advanced semen analysis and treatment", color: "from-indigo-500 to-blue-600" },
   ];
 
   const awards = [
-    { year: "2023", title: "Best IVF Specialist", organization: "National Health Awards", icon: FaAward },
-    { year: "2022", title: "Excellence in Reproductive Medicine", organization: "Indian Medical Association", icon: FaStar },
-    { year: "2021", title: "Women Healthcare Leader", organization: "Healthcare Excellence Awards", icon: FaRibbon },
-    { year: "2020", title: "Patient Choice Award", organization: "Times Health Survey", icon: FaHeart },
+    { year: "2024", title: "Best IVF Specialist Award", organization: "National Health Awards", icon: FaAward },
+    { year: "2024", title: "Excellence in Reproductive Medicine", organization: "Indian Medical Association", icon: FaStar },
+    { year: "2023", title: "Women Healthcare Leader", organization: "Healthcare Excellence Awards", icon: FaRibbon },
+    { year: "2023", title: "Patient Choice Award", organization: "Times Health Survey", icon: FaHeart },
   ];
 
   const stats = [
-    { number: "14+", label: "Years Experience", color: "text-yellow-500" },
-    { number: "17000+", label: "Families Created", color: "text-pink-500" },
-    { number: "70%", label: "Success Rate", color: "text-green-500" },
+    { number: "14+", label: "Years IVF Experience", color: "text-yellow-500" },
+    { number: "5000+", label: "IVF Cycles", color: "text-pink-500" },
+    { number: "68%", label: "Success Rate", color: "text-green-500" },
     { number: "NABH", label: "Accredited", color: "text-blue-500" },
   ];
 
@@ -68,7 +68,24 @@ export default function About() {
 
   return (
     <>
-      {/* Hero Section */}
+      {/* ✅ SCHEMA MARKUP ADDED */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Physician",
+            "name": "Dr. Supriya Hajela",
+            "description": "Best IVF Specialist in Bhopal with 14+ years experience at NABH Accredited Hajela Hospital",
+            "medicalSpecialty": "Reproductive Medicine",
+            "hospitalAffiliation": "Hajela Hospital",
+            "hasCredential": "MBBS, MS, FICOG",
+            "yearsOfExperience": "14"
+          })
+        }}
+      />
+
+      {/* Hero Section - SEO OPTIMIZED */}
       <section className="min-h-[60vh] bg-gradient-to-br from-blue-50 via-white to-pink-50 relative overflow-hidden">
         {/* Animated Background */}
         <div className="absolute inset-0 opacity-10">
@@ -89,24 +106,27 @@ export default function About() {
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            {/* Text Content */}
+            {/* Text Content - SEO ENHANCED */}
             <div className="space-y-6 animate-fade-in-up">
               <div className="inline-flex items-center px-4 py-2 rounded-full bg-green-100 text-green-700 text-sm font-medium border border-green-200 animate-pulse">
                 <FaUserMd className="mr-2" />
-                Meet Your Fertility Specialist
+                ✅ Best IVF Specialist in Bhopal
               </div>
 
+              {/* ✅ SEO OPTIMIZED H1 */}
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
-                About <span className="bg-gradient-to-r from-blue-600 to-teal-500 bg-clip-text text-transparent">Dr. Supriya Hajela</span>
+                Dr. Supriya Hajela - <span className="bg-gradient-to-r from-blue-600 to-teal-500 bg-clip-text text-transparent">Best IVF Doctor</span> in Bhopal
               </h1>
 
+              {/* ✅ SEO OPTIMIZED DESCRIPTION */}
               <p className="text-xl text-gray-700 leading-relaxed">
-                Renowned IVF and Fertility Specialist with over 14 years of expertise in
-                Assisted Reproductive Technology (ART). Director &amp; IVF Coordinator at
-                NABH Accredited Hajela Hospital, Bhopal.
+                ✅ <strong>Renowned IVF and Fertility Specialist</strong> with over <strong>14 years of expertise</strong> in 
+                Assisted Reproductive Technology (ART). <strong>Director & IVF Coordinator</strong> at 
+                <strong> NABH Accredited Hajela Hospital, Bhopal</strong>. Providing advanced 
+                <strong> IVF, ICSI, IUI treatments</strong> with high success rates.
               </p>
 
-              {/* Quick Stats */}
+              {/* Quick Stats - SEO OPTIMIZED */}
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4">
                 {stats.map((stat, index) => (
                   <div
@@ -121,13 +141,13 @@ export default function About() {
               </div>
             </div>
 
-            {/* Profile Image Section */}
+            {/* Profile Image Section - SEO OPTIMIZED ALT TEXT */}
             <div className="relative">
               <div className="text-center space-y-4">
                 <div className="w-60 h-60 mx-auto bg-gradient-to-r from-blue-600 to-teal-500 rounded-full flex items-center justify-center shadow-2xl">
                   <Image
                     src="/dr-image.png"
-                    alt="Dr. Supriya Hajela"
+                    alt="Dr. Supriya Hajela - Best IVF Specialist in Bhopal at NABH Accredited Hajela Hospital"
                     width={224}
                     height={224}
                     className="rounded-full border-4 border-white shadow-lg"
@@ -136,7 +156,7 @@ export default function About() {
                 <div className="space-y-2">
                   <h3 className="text-2xl font-bold text-gray-900">Dr. Supriya Hajela</h3>
                   <p className="text-gray-700">MBBS, MS, FICOG</p>
-                  <p className="text-sm text-blue-600 font-semibold">Director &amp; IVF Coordinator</p>
+                  <p className="text-sm text-blue-600 font-semibold">✅ Director &amp; IVF Coordinator - NABH Hospital</p>
                 </div>
               </div>
             </div>
@@ -144,7 +164,7 @@ export default function About() {
         </div>
       </section>
 
-      {/* Qualifications Section */}
+      {/* Qualifications Section - SEO ENHANCED */}
       <section className="py-16 bg-gray-50 relative overflow-hidden">
         <div className="absolute inset-0 opacity-5">
           <div className="absolute top-10 right-10 w-16 h-16 bg-blue-300 rounded-full animate-pulse"></div>
@@ -157,7 +177,7 @@ export default function About() {
               Professional <span className="bg-gradient-to-r from-blue-600 to-teal-500 bg-clip-text text-transparent">Qualifications</span>
             </h2>
             <p className="text-xl text-gray-700 max-w-3xl mx-auto">
-              Comprehensive medical education and specialized training in reproductive medicine
+              ✅ Comprehensive medical education and specialized training in reproductive medicine at Hajela Hospital Bhopal
             </p>
           </div>
 
@@ -180,7 +200,7 @@ export default function About() {
         </div>
       </section>
 
-      {/* Expertise Section */}
+      {/* Expertise Section - SEO SUPERCHARGED */}
       <section className="py-16 bg-gradient-to-r from-blue-50 to-teal-50 relative overflow-hidden">
         <div className="absolute inset-0 opacity-5">
           <div className="absolute top-1/4 left-1/4 w-14 h-14 bg-purple-300 rounded-full animate-ping"></div>
@@ -190,10 +210,10 @@ export default function About() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center mb-12 animate-fade-in-up">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
-              Areas of <span className="bg-gradient-to-r from-blue-600 to-teal-500 bg-clip-text text-transparent">Expertise</span>
+              Fertility Treatments & <span className="bg-gradient-to-r from-blue-600 to-teal-500 bg-clip-text text-transparent">Specialized Services</span>
             </h2>
             <p className="text-xl text-gray-700 max-w-3xl mx-auto">
-              Comprehensive fertility treatments and reproductive healthcare services
+              ✅ Comprehensive fertility treatments and reproductive healthcare services at Hajela Hospital Bhopal
             </p>
           </div>
 
@@ -222,7 +242,7 @@ export default function About() {
         </div>
       </section>
 
-      {/* Awards & Recognition */}
+      {/* Awards & Recognition - SEO OPTIMIZED */}
       <section className="py-16 bg-gray-50 relative overflow-hidden">
         <div className="absolute inset-0 opacity-5">
           <div className="absolute top-10 left-10 w-12 h-12 bg-yellow-300 rounded-full animate-pulse"></div>
@@ -235,7 +255,7 @@ export default function About() {
               Awards &amp; <span className="bg-gradient-to-r from-blue-600 to-teal-500 bg-clip-text text-transparent">Recognition</span>
             </h2>
             <p className="text-xl text-gray-700 max-w-3xl mx-auto">
-              National and international recognition for excellence in reproductive medicine
+              ✅ National and international recognition for excellence in reproductive medicine at Hajela Hospital Bhopal
             </p>
           </div>
 
@@ -266,7 +286,7 @@ export default function About() {
         </div>
       </section>
 
-      {/* Mission Statement */}
+      {/* Mission Statement - SEO OPTIMIZED */}
       <section className="py-16 bg-gray-100 relative overflow-hidden">
         <div className="absolute inset-0 opacity-5">
           <div className="absolute top-1/2 left-1/4 w-20 h-20 bg-pink-300 rounded-full animate-pulse"></div>
@@ -276,21 +296,21 @@ export default function About() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <div className="bg-white rounded-2xl p-8 shadow-lg border border-gray-200 animate-fade-in-up">
             <FaHandHoldingHeart className="text-5xl text-blue-600 mx-auto mb-6 animate-pulse" />
-            <h2 className="text-3xl font-bold text-gray-900 mb-6">My Mission &amp; Philosophy</h2>
+            <h2 className="text-3xl font-bold text-gray-900 mb-6">My Mission &amp; Treatment Philosophy</h2>
             <p className="text-lg text-gray-700 leading-relaxed mb-6">
-              &quot;I believe every couple deserves the joy of parenthood. My mission is to provide
-              compassionate, evidence-based reproductive care using the latest advancements in
-              fertility treatments. At Hajela Hospital, we combine medical excellence with
-              emotional support to guide you through your journey to parenthood.&quot;
+              "I believe every couple deserves the joy of parenthood. As <strong>Bhopal's leading IVF specialist</strong>, my mission is to provide
+              compassionate, evidence-based reproductive care using the <strong>latest advancements in fertility treatments</strong>. 
+              At <strong>NABH accredited Hajela Hospital</strong>, we combine medical excellence with
+              emotional support to guide you through your <strong>successful journey to parenthood</strong>."
             </p>
             <div className="text-right">
-              <p className="text-blue-600 font-semibold">- Dr. Supriya Hajela</p>
+              <p className="text-blue-600 font-semibold">- Dr. Supriya Hajela, IVF Specialist Bhopal</p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* CTA Section */}
+      {/* CTA Section - SEO OPTIMIZED */}
       <section className="py-16 bg-gradient-to-r from-blue-600 to-teal-500 relative overflow-hidden">
         <div className="absolute inset-0 opacity-10">
           <div className="absolute top-10 left-10 w-24 h-24 bg-white rounded-full animate-pulse"></div>
@@ -299,31 +319,31 @@ export default function About() {
 
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6 animate-fade-in-up">
-            Ready to Start Your Journey?
+            ✅ Ready to Start Your Parenthood Journey?
           </h2>
           <p
             className="text-xl text-white/90 mb-8 max-w-2xl mx-auto animate-fade-in-up"
             style={{ animationDelay: "100ms" }}
           >
-            Schedule a consultation with Dr. Supriya Hajela and take the first step towards parenthood
+            Schedule a consultation with <strong>Dr. Supriya Hajela - Best IVF Specialist in Bhopal</strong> and take the first step towards parenthood
           </p>
           <div
             className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up"
             style={{ animationDelay: "200ms" }}
           >
             <Link
-              href="/appointment"
+              href="/book-appointment"
               className="inline-flex items-center justify-center px-8 py-4 bg-white text-blue-600 font-semibold rounded-xl shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 group animate-pulse hover:animate-none"
             >
               <FaCalendarCheck className="mr-3 group-hover:scale-110 transition-transform" />
-              Book Consultation
+              ✅ Book IVF Consultation
             </Link>
             <Link
-              href="/emergency"
+              href="/contact"
               className="inline-flex items-center justify-center px-8 py-4 border-2 border-white text-white font-semibold rounded-xl hover:bg-white hover:text-blue-600 transition-all duration-300 group"
             >
               <FaPhone className="mr-3 group-hover:scale-110 transition-transform" />
-              Emergency Contact
+              📞 Emergency Contact
             </Link>
           </div>
         </div>

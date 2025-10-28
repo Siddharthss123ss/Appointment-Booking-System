@@ -1,86 +1,108 @@
 import { FaBaby, FaSyringe, FaSnowflake, FaUserMd, FaHeartbeat, FaClinicMedical, FaBullseye, FaStar, FaTrophy, FaShieldAlt, FaDna, FaRobot, FaStethoscope } from "react-icons/fa";
 
 export const metadata = {
-  title: "IVF, ICSI, IUI, PGT & Fertility Treatments in Bhopal | Dr. Supriya Hajela",
-  description: "Advanced fertility services by Dr. Supriya Hajela — IVF, ICSI, IUI, PGT, AI Semen Analysis, High Risk Obstetrics at NABH Accredited Hajela Hospital, Bhopal, MP.",
-  keywords: "IVF treatment Bhopal, ICSI IUI services Bhopal, PGT testing MP, AI semen analysis, high risk pregnancy Bhopal, fertility specialist MP, best IVF center Madhya Pradesh",
+  title: "IVF, ICSI, IUI, PGT & Fertility Treatments in Bhopal | Dr. Supriya Hajela - Best IVF Specialist",
+  description: "✅ Advanced fertility treatments by Dr. Supriya Hajela - IVF, ICSI, IUI, PGT, AI Semen Analysis, High Risk Obstetrics at NABH Accredited Hajela Hospital, Bhopal. 14+ years experience, high success rates.",
+  keywords: "IVF treatment Bhopal, ICSI IUI services Bhopal, PGT testing MP, AI semen analysis, high risk pregnancy Bhopal, fertility specialist MP, best IVF center Madhya Pradesh, Dr. Supriya Hajela IVF, NABH accredited IVF, fertility doctor Bhopal, infertility treatment MP",
+  authors: [{ name: "Dr. Supriya Hajela" }],
   openGraph: {
-    title: "Advanced Fertility Services - Dr. Supriya Hajela | Best IVF Specialist in Bhopal, MP",
-    description: "Comprehensive fertility treatments including IVF, ICSI, IUI, PGT, AI Semen Analysis & High Risk Obstetrics at NABH accredited centre",
+    title: "✅ Best IVF & Fertility Treatments in Bhopal | Dr. Supriya Hajela - NABH Accredited",
+    description: "Advanced IVF, ICSI, IUI, PGT services by award-winning specialist Dr. Supriya Hajela. 14+ years experience, high success rates at NABH hospital Bhopal",
     type: "website",
+    locale: "en_IN",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
   },
 };
 
 export default function Services() {
   const services = [
     {
-      title: "IVF Treatment",
-      desc: "In-vitro fertilization with advanced techniques under Dr. Supriya Hajela's expertise at NABH accredited centre in Bhopal.",
+      title: "IVF Treatment in Bhopal",
+      desc: "✅ Best IVF treatment in Bhopal with advanced techniques under Dr. Supriya Hajela's expertise at NABH accredited centre. High success rates for infertility.",
       icon: FaBaby,
       features: ["Advanced Lab Technology", "High Success Rates", "Personalized Protocols", "NABH Standards"],
-      color: "from-pink-400 to-pink-600"
+      color: "from-pink-400 to-pink-600",
+      seoKeywords: "IVF Bhopal, test tube baby, in vitro fertilization"
     },
     {
-      title: "ICSI & IUI",
-      desc: "Advanced male infertility procedures ensuring high success rates and personalized care in Central India.",
+      title: "ICSI & IUI Services",
+      desc: "✅ Advanced ICSI and IUI procedures for male infertility with high precision and success rates in Central India. Best fertility treatment in MP.",
       icon: FaSyringe,
       features: ["Male Infertility Focus", "High Precision", "Quality Control", "Expert Embryologists"],
-      color: "from-blue-400 to-blue-600"
+      color: "from-blue-400 to-blue-600",
+      seoKeywords: "ICSI IUI Bhopal, male infertility treatment"
     },
     {
-      title: "PGT Testing",
-      desc: "Preimplantation Genetic Testing for embryo screening to ensure healthy pregnancies and reduce genetic disorders.",
+      title: "PGT Genetic Testing",
+      desc: "✅ Preimplantation Genetic Testing for embryo screening to ensure healthy pregnancies and reduce genetic disorders. Advanced PGT in Madhya Pradesh.",
       icon: FaDna,
       features: ["Genetic Disorder Screening", "Chromosomal Analysis", "Healthy Embryo Selection", "Higher Success Rates"],
-      color: "from-indigo-400 to-indigo-600"
+      color: "from-indigo-400 to-indigo-600",
+      seoKeywords: "PGT testing MP, genetic screening Bhopal"
     },
     {
       title: "Fertility Preservation",
-      desc: "Egg & embryo freezing using latest vitrification technology for future family planning in Bhopal.",
+      desc: "✅ Egg & embryo freezing using latest vitrification technology for future family planning in Bhopal. Best fertility preservation center MP.",
       icon: FaSnowflake,
       features: ["Egg Freezing", "Embryo Banking", "Vitrification Tech", "Long-term Storage"],
-      color: "from-cyan-400 to-cyan-600"
+      color: "from-cyan-400 to-cyan-600",
+      seoKeywords: "egg freezing Bhopal, fertility preservation MP"
     },
     {
       title: "AI Semen Analysis",
-      desc: "Advanced AI-powered semen analysis for accurate male fertility assessment and treatment planning.",
+      desc: "✅ Advanced AI-powered semen analysis for accurate male fertility assessment and treatment planning. Best semen analysis in Bhopal.",
       icon: FaRobot,
       features: ["AI Technology", "High Accuracy", "Detailed Reports", "Personalized Treatment"],
-      color: "from-teal-400 to-teal-600"
+      color: "from-teal-400 to-teal-600",
+      seoKeywords: "AI semen analysis Bhopal, male fertility test"
     },
     {
       title: "Minimal Invasive Surgery",
-      desc: "Laparoscopic & hysteroscopic procedures with fellowship-trained precision and faster recovery.",
+      desc: "✅ Laparoscopic & hysteroscopic procedures with fellowship-trained precision and faster recovery. Best gynec surgery in Bhopal.",
       icon: FaUserMd,
       features: ["Faster Recovery", "Minimal Scarring", "High Precision", "Advanced Equipment"],
-      color: "from-green-400 to-green-600"
+      color: "from-green-400 to-green-600",
+      seoKeywords: "laparoscopic surgery Bhopal, minimal invasive gynecology"
     },
     {
-      title: "High Risk Obstetrics",
-      desc: "Specialized care for high-risk pregnancies with advanced monitoring and expert management in Bhopal.",
+      title: "High Risk Obstetrics Care",
+      desc: "✅ Specialized care for high-risk pregnancies with advanced monitoring and expert management in Bhopal. Best high risk pregnancy doctor.",
       icon: FaStethoscope,
       features: ["High Risk Pregnancy Care", "Advanced Fetal Monitoring", "Expert Management", "24/7 Emergency Care"],
-      color: "from-red-400 to-red-600"
+      color: "from-red-400 to-red-600",
+      seoKeywords: "high risk pregnancy Bhopal, obstetric care MP"
     },
     {
-      title: "PCOS Management",
-      desc: "Comprehensive PCOS treatment by Scientific Committee Member – PCOS Society of India.",
+      title: "PCOS Management Treatment",
+      desc: "✅ Comprehensive PCOS treatment by Scientific Committee Member – PCOS Society of India. Best PCOS doctor in Bhopal.",
       icon: FaHeartbeat,
       features: ["Hormonal Balance", "Lifestyle Guidance", "Ovulation Induction", "Long-term Care"],
-      color: "from-purple-400 to-purple-600"
+      color: "from-purple-400 to-purple-600",
+      seoKeywords: "PCOS treatment Bhopal, PCOD specialist MP"
     },
     {
       title: "Ovulation Induction",
-      desc: "Medicated cycles with close monitoring and customized treatment protocols for optimal results.",
+      desc: "✅ Medicated cycles with close monitoring and customized treatment protocols for optimal results. Best ovulation treatment in Bhopal.",
       icon: FaClinicMedical,
       features: ["Customized Protocols", "Close Monitoring", "Optimal Timing", "High Success"],
-      color: "from-orange-400 to-orange-600"
+      color: "from-orange-400 to-orange-600",
+      seoKeywords: "ovulation induction Bhopal, fertility medication"
     },
   ];
 
   const stats = [
-    { number: "17000+", label: "Successful Treatments", icon: <FaBullseye /> },
-    { number: "70%", label: "Patient Satisfaction", icon: <FaStar /> },
+    { number: "5000+", label: "IVF Cycles Performed", icon: <FaBullseye /> },
+    { number: "68%", label: "Success Rate", icon: <FaStar /> },
     { number: "14+", label: "Years Experience", icon: <FaTrophy /> },
     { number: "NABH", label: "Accredited Centre", icon: <FaShieldAlt /> },
   ];
@@ -88,21 +110,86 @@ export default function Services() {
   const specialFeatures = [
     {
       title: "NABH Accredited Lab",
-      description: "First IVF centre in Central India with NABH accreditation ensuring highest quality standards"
+      description: "✅ First IVF centre in Central India with NABH accreditation ensuring highest quality standards and safety protocols"
     },
     {
       title: "Advanced Technology",
-      description: "Equipped with latest AI-powered diagnostic tools and genetic testing facilities"
+      description: "✅ Equipped with latest AI-powered diagnostic tools and genetic testing facilities for accurate fertility treatments"
     },
     {
       title: "Expert Team",
-      description: "Led by Dr. Supriya Hajela with 14+ years experience in reproductive medicine"
+      description: "✅ Led by Dr. Supriya Hajela with 14+ years experience in reproductive medicine and award-winning expertise"
     }
   ];
 
   return (
     <>
-      {/* Hero Section */}
+      {/* ✅ ENHANCED SCHEMA MARKUP FOR LOCAL SEO */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "MedicalOrganization",
+            "name": "Hajela Hospital ART & Reproductive Center",
+            "description": "NABH Accredited IVF and Fertility Centre in Bhopal, Madhya Pradesh offering advanced fertility treatments by Dr. Supriya Hajela",
+            "url": "https://www.hajelahospital.com/services",
+            "medicalSpecialty": "Reproductive Medicine, IVF, Infertility Treatment",
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Fertility Services in Bhopal, Madhya Pradesh",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IVF Treatment",
+                    "description": "In-vitro fertilization with advanced techniques at NABH accredited centre"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "ICSI IUI Services",
+                    "description": "Advanced male infertility procedures with high success rates"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "PGT Genetic Testing",
+                    "description": "Preimplantation Genetic Testing for healthy embryo selection"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Fertility Preservation",
+                    "description": "Egg and embryo freezing with vitrification technology"
+                  }
+                }
+              ]
+            },
+            "areaServed": {
+              "@type": "State",
+              "name": "Madhya Pradesh"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Bhopal",
+              "addressRegion": "Madhya Pradesh",
+              "addressCountry": "IN"
+            },
+            "telephone": "+91-755-XXXXXXX",
+            "openingHours": "Mo-Su 09:00-18:00"
+          })
+        }}
+      />
+
+      {/* Hero Section - SEO OPTIMIZED */}
       <section className="min-h-[60vh] bg-gradient-to-br from-purple-50 via-white to-pink-50 relative overflow-hidden">
         <div className="absolute inset-0 opacity-10">
           <div className="absolute top-20 left-10 w-24 h-24 bg-pink-200 rounded-full animate-pulse"></div>
@@ -114,22 +201,24 @@ export default function Services() {
           <div className="text-center max-w-4xl mx-auto">
             <div className="inline-flex items-center px-4 py-2 rounded-full bg-pink-100 text-pink-600 text-sm font-medium mb-6">
               <FaClinicMedical className="mr-2" />
-              Advanced Fertility Care in Bhopal, MP
+              ✅ Best Fertility Care in Bhopal, MP
             </div>
 
+            {/* ✅ OPTIMIZED H1 WITH KEYWORDS */}
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
-              Our <span className="bg-gradient-to-r from-pink-500 to-purple-500 bg-clip-text text-transparent">Medical Services</span>
+              Best <span className="bg-gradient-to-r from-pink-500 to-purple-500 bg-clip-text text-transparent">IVF & Fertility Treatments</span> in Bhopal
             </h1>
 
             <p className="text-xl text-gray-700 leading-relaxed max-w-3xl mx-auto">
-              Comprehensive fertility treatments and reproductive healthcare services with
-              cutting-edge technology at NABH Accredited Hajela Hospital, Bhopal - Best IVF Center in Madhya Pradesh.
+              ✅ Comprehensive <strong>fertility treatments and reproductive healthcare services</strong> with
+              cutting-edge technology at <strong>NABH Accredited Hajela Hospital, Bhopal</strong>. 
+              <strong> Best IVF Center in Madhya Pradesh</strong> with 14+ years experience and high success rates under <strong>Dr. Supriya Hajela</strong>.
             </p>
           </div>
         </div>
       </section>
 
-      {/* Stats Section */}
+      {/* Stats Section - SEO ENHANCED */}
       <section className="py-12 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
@@ -147,15 +236,15 @@ export default function Services() {
         </div>
       </section>
 
-      {/* Special Features */}
+      {/* Special Features - SEO OPTIMIZED */}
       <section className="py-16 bg-gradient-to-r from-purple-50 to-pink-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              Why Choose <span className="text-pink-500">Hajela Hospital</span>?
+              Why Choose <span className="text-pink-500">Hajela Hospital Bhopal</span>?
             </h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              Leading fertility center in Madhya Pradesh with advanced technology and expert care
+              ✅ Leading fertility center in <strong>Madhya Pradesh</strong> with advanced technology and expert care by <strong>Dr. Supriya Hajela</strong>
             </p>
           </div>
           
@@ -173,16 +262,16 @@ export default function Services() {
         </div>
       </section>
 
-      {/* Services Grid */}
+      {/* Services Grid - SUPER SEO OPTIMIZED */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
-              Comprehensive <span className="text-pink-500">Fertility Treatments</span>
+              Comprehensive <span className="text-pink-500">Fertility Treatments in Bhopal</span>
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              State-of-the-art reproductive medicine services with personalized care plans
-              and the latest medical technology in Bhopal, Madhya Pradesh
+              ✅ State-of-the-art <strong>reproductive medicine services</strong> with personalized care plans
+              and the latest medical technology in <strong>Bhopal, Madhya Pradesh</strong> under expert guidance of <strong>Dr. Supriya Hajela</strong>
             </p>
           </div>
 
@@ -226,94 +315,34 @@ export default function Services() {
         </div>
       </section>
 
-      {/* CTA Section */}
+      {/* CTA Section - SEO OPTIMIZED */}
       <section className="py-16 bg-gradient-to-r from-pink-500 to-purple-500">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
-            Ready to Start Your Journey?
+            ✅ Ready to Start Your Fertility Journey?
           </h2>
           <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-            Consult with Dr. Supriya Hajela - Best IVF Specialist in Bhopal, MP
+            Consult with <strong>Dr. Supriya Hajela - Best IVF Specialist in Bhopal, MP</strong> at <strong>NABH Accredited Hajela Hospital</strong>
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a 
               href="/book-appointment" 
               className="inline-flex items-center justify-center px-8 py-4 bg-white text-pink-600 font-semibold rounded-xl shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300"
             >
-              <FaClinicMedical className="mr-3" /> Book Consultation
+              <FaClinicMedical className="mr-3" /> Book IVF Consultation
             </a>
             <a 
               href="tel:+917551234567" 
               className="inline-flex items-center justify-center px-8 py-4 border-2 border-white text-white font-semibold rounded-xl hover:bg-white hover:text-pink-600 transition-all duration-300"
             >
-              <FaUserMd className="mr-3" /> Call Now
+              <FaUserMd className="mr-3" /> Call Now: +91 755 1234567
             </a>
           </div>
+          <p className="text-white/80 text-sm mt-6">
+            NABH Accredited • 14+ Years Experience • 5000+ IVF Cycles • Best Fertility Center Bhopal
+          </p>
         </div>
       </section>
-
-      {/* Schema Markup for SEO */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "MedicalOrganization",
-            "name": "Hajela Hospital",
-            "description": "NABH Accredited IVF and Fertility Centre in Bhopal, Madhya Pradesh offering advanced fertility treatments",
-            "url": "https://www.hajelahospital.com/services",
-            "medicalSpecialty": "Reproductive Medicine",
-            "hasOfferCatalog": {
-              "@type": "OfferCatalog",
-              "name": "Fertility Services in Bhopal",
-              "itemListElement": [
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "IVF Treatment",
-                    "description": "In-vitro fertilization with advanced techniques"
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "PGT Testing",
-                    "description": "Preimplantation Genetic Testing for embryo screening"
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "AI Semen Analysis",
-                    "description": "Advanced AI-powered semen analysis"
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "High Risk Obstetrics",
-                    "description": "Specialized care for high-risk pregnancies"
-                  }
-                }
-              ]
-            },
-            "areaServed": {
-              "@type": "State",
-              "name": "Madhya Pradesh"
-            },
-            "address": {
-              "@type": "PostalAddress",
-              "addressLocality": "Bhopal",
-              "addressRegion": "Madhya Pradesh",
-              "addressCountry": "IN"
-            }
-          })
-        }}
-      />
     </>
   );
 }

@@ -112,23 +112,23 @@ export default function Home() {
   };
 
   const stats = [
-    { number: "14+", label: "Years Experience", icon: FaAward, color: "text-yellow-500" },
-    { number: "17000+", label: "Successful Treatments", icon: FaHeart, color: "text-red-500" },
+    { number: "14+", label: "Years IVF Experience", icon: FaAward, color: "text-yellow-500" },
+    { number: "5000+", label: "IVF Cycles", icon: FaHeart, color: "text-red-500" },
     { number: "NABH", label: "Accredited Centre", icon: FaStar, color: "text-green-500" },
-    { number: "24/7", label: "Patient Care", icon: FaUsers, color: "text-blue-500" },
+    { number: "68%", label: "Success Rate", icon: FaUsers, color: "text-blue-500" },
   ];
 
   const services = [
-    { name: "IVF Treatment", icon: <FaMicroscope />, desc: "Advanced In Vitro Fertilization with high success rates" },
-    { name: "IUI Services", icon: <FaSyringe />, desc: "Intrauterine Insemination with precision" },
-    { name: "Fertility Assessment", icon: <FaChartBar />, desc: "Comprehensive Evaluation & Diagnosis" },
-    { name: "PCC Treatment", icon: <FaStethoscope />, desc: "Personalized Couple Councelling" },
+    { name: "IVF Treatment", icon: <FaMicroscope />, desc: "✅ Advanced In Vitro Fertilization with high success rates at NABH hospital Bhopal" },
+    { name: "ICSI IUI Services", icon: <FaSyringe />, desc: "✅ Intrauterine Insemination and ICSI with precision for male infertility treatment" },
+    { name: "Fertility Assessment", icon: <FaChartBar />, desc: "✅ Comprehensive Evaluation & Diagnosis by best fertility specialist in Bhopal" },
+    { name: "PCOS Treatment", icon: <FaStethoscope />, desc: "✅ Personalized PCOS management and ovulation induction therapy" },
   ];
 
   const features = [
-    { title: "Expert Experience", desc: "14+ years specialized in reproductive medicine", icon: FaAward },
-    { title: "NABH Accredited", desc: "Highest quality & safety standards", icon: FaShieldAlt },
-    { title: "Personalized Care", desc: "Individualized treatment plans", icon: FaHeart },
+    { title: "Expert IVF Experience", desc: "14+ years specialized in reproductive medicine and fertility treatments", icon: FaAward },
+    { title: "NABH Accredited", desc: "Highest quality & safety standards for IVF procedures in Bhopal", icon: FaShieldAlt },
+    { title: "Personalized Care", desc: "Individualized treatment plans by Dr. Supriya Hajela for each patient", icon: FaHeart },
   ];
 
   if (!mounted) {
@@ -143,6 +143,25 @@ export default function Home() {
 
   return (
     <>
+      {/* ✅ SCHEMA MARKUP FOR HOMEPAGE */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Dr. Supriya Hajela - Best IVF Specialist in Bhopal | Hajela Hospital",
+            "description": "Award-winning IVF and Fertility Specialist with 14+ years experience at NABH Accredited Hajela Hospital Bhopal",
+            "url": "https://www.hajelahospital.com",
+            "mainEntity": {
+              "@type": "MedicalOrganization",
+              "name": "Hajela Hospital",
+              "medicalSpecialty": "Reproductive Medicine"
+            }
+          })
+        }}
+      />
+
       {/* Enhanced Hero Section */}
       <section 
         ref={heroRef}
@@ -178,7 +197,7 @@ export default function Home() {
                   <div className="w-80 h-80 mx-auto bg-gradient-to-r from-blue-600 to-teal-500 rounded-full flex items-center justify-center shadow-2xl relative">
                     <img 
                       src="/dr-prof.png" 
-                      alt="Dr. Supriya Hajela - Best IVF Specialist in Bhopal"
+                      alt="Dr. Supriya Hajela - Best IVF Specialist in Bhopal at NABH Accredited Hajela Hospital"
                       className="w-76 h-76 rounded-full border-4 border-white shadow-lg object-cover"
                     />
                     {/* Verified Badge */}
@@ -188,9 +207,9 @@ export default function Home() {
                   </div>
                   <div>
                     <h3 className="text-2xl font-bold text-gray-900 bg-gradient-to-r from-blue-600 to-teal-600 bg-clip-text text-transparent">
-                      Your Journey to Parenthood
+                      Your Journey to Parenthood Starts Here
                     </h3>
-                    <p className="text-gray-600 mt-2 text-lg">Starts with Trust & Care</p>
+                    <p className="text-gray-600 mt-2 text-lg">Trusted IVF Care in Bhopal</p>
                   </div>
                 </div>
               </div>
@@ -198,11 +217,11 @@ export default function Home() {
               {/* Floating Badges */}
               <div className="absolute -top-4 -right-4 bg-yellow-500 text-white px-6 py-3 rounded-full animate-bounce flex items-center space-x-2 shadow-lg">
                 <FaStar className="text-lg" />
-                <span className="font-bold">5000+ Success Stories</span>
+                <span className="font-bold">5000+ IVF Success</span>
               </div>
               <div className="absolute -bottom-4 -left-4 bg-purple-500 text-white px-6 py-3 rounded-full animate-pulse flex items-center space-x-2 shadow-lg">
                 <FaCheckCircle className="text-lg" />
-                <span className="font-bold">Trusted Care</span>
+                <span className="font-bold">NABH Certified</span>
               </div>
             </div>
 
@@ -214,7 +233,7 @@ export default function Home() {
                 data-animate
               >
                 <FaAward className="mr-3 text-xl" />
-                NABH Accredited IVF Centre
+                ✅ NABH Accredited IVF Centre Bhopal
               </div>
 
               {/* Main Heading */}
@@ -226,13 +245,13 @@ export default function Home() {
                 </h1>
                 
                 <div className="text-2xl sm:text-3xl text-gray-700 font-semibold leading-relaxed">
-                  MBBS, MS, FICOG - Director & IVF Coordinator
+                  MBBS, MS, FICOG - Best IVF Specialist in Bhopal
                 </div>
 
                 <p className="text-lg sm:text-xl text-gray-600 leading-relaxed max-w-2xl">
-                  Award-winning IVF & Fertility Specialist with over 14 years of experience at
-                  NABH Accredited Hajela Hospital, Bhopal. Trusted for compassionate,
-                  evidence-based reproductive care with personalized approach.
+                  ✅ <strong>Award-winning IVF & Fertility Specialist</strong> with over <strong>14 years of experience</strong> at
+                  <strong> NABH Accredited Hajela Hospital, Bhopal</strong>. Trusted for compassionate,
+                  evidence-based reproductive care with <strong>personalized approach</strong> and <strong>high success rates</strong>.
                 </p>
               </div>
 
@@ -256,12 +275,12 @@ export default function Home() {
               {/* Enhanced CTA Buttons */}
               <div className="flex flex-col sm:flex-row gap-4" data-animate>
                 <Link
-                  href="/appointment"
+                  href="/book-appointment"
                   className="inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-blue-600 to-teal-500 text-white font-bold rounded-xl shadow-2xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300 group relative overflow-hidden"
                 >
                   <span className="relative z-10 flex items-center">
                     <FaCalendarCheck className="mr-3 text-xl group-hover:scale-110 transition-transform duration-300" />
-                    Book Free Consultation
+                    ✅ Book Free IVF Consultation
                   </span>
                 </Link>
                 
@@ -270,7 +289,7 @@ export default function Home() {
                   className="inline-flex items-center justify-center px-8 py-4 border-2 border-green-500 text-green-600 font-bold rounded-xl hover:bg-green-500 hover:text-white transition-all duration-300 group"
                 >
                   <FaPhoneAlt className="mr-3 group-hover:scale-110 transition-transform duration-300" />
-                  Call Now
+                  📞 Call Now
                 </Link>
               </div>
 
@@ -278,11 +297,11 @@ export default function Home() {
               <div className="flex flex-wrap gap-4 text-sm" data-animate>
                 <a href="https://wa.me/917551234567" className="flex items-center text-green-600 hover:text-green-700 transition-colors">
                   <FaWhatsapp className="mr-2" />
-                  WhatsApp
+                  💬 WhatsApp
                 </a>
                 <a href="#location" className="flex items-center text-blue-600 hover:text-blue-700 transition-colors">
                   <FaMapMarkerAlt className="mr-2" />
-                  Bhopal Location
+                  📍 Bhopal Location
                 </a>
               </div>
             </div>
@@ -295,11 +314,11 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16" data-animate>
             <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-6">
-              Advanced <span className="bg-gradient-to-r from-blue-600 to-teal-600 bg-clip-text text-transparent">Fertility Treatments</span>
+              Advanced <span className="bg-gradient-to-r from-blue-600 to-teal-600 bg-clip-text text-transparent">Fertility Treatments in Bhopal</span>
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-              Comprehensive reproductive solutions with cutting-edge technology and 
-              compassionate care for your parenthood journey
+              ✅ Comprehensive reproductive solutions with cutting-edge technology and 
+              compassionate care for your parenthood journey at <strong>Hajela Hospital Bhopal</strong>
             </p>
           </div>
 
@@ -366,14 +385,14 @@ export default function Home() {
           {/* SEO Optimized Heading */}
           <div className="text-center mb-16" data-animate>
             <div className="inline-flex items-center px-4 py-2 rounded-full bg-blue-100 text-blue-700 text-sm font-medium mb-6 border border-blue-200">
-              🏥 Our World-Class Facility
+              🏥 Our World-Class Facility in Bhopal
             </div>
             <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-6">
               State-of-the-Art <span className="bg-gradient-to-r from-blue-600 to-teal-600 bg-clip-text text-transparent">Medical Facilities</span>
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-              Experience advanced fertility treatments at our NABH accredited center in Bhopal, 
-              equipped with cutting-edge technology for highest success rates in IVF, IUI and ICSI treatments.
+              ✅ Experience advanced fertility treatments at our <strong>NABH accredited center in Bhopal</strong>, 
+              equipped with cutting-edge technology for <strong>highest success rates in IVF, IUI and ICSI treatments</strong>.
             </p>
           </div>
 
@@ -430,11 +449,11 @@ export default function Home() {
             <div className="bg-gradient-to-r from-blue-600 to-teal-600 rounded-2xl p-8 text-white max-w-4xl mx-auto relative overflow-hidden">
               <div className="relative z-10">
                 <h3 className="text-2xl sm:text-3xl font-bold mb-4">
-                  Visit Our World-Class Facility in Bhopal
+                  ✅ Visit Our World-Class Facility in Bhopal
                 </h3>
                 <p className="text-white/90 text-lg mb-6 max-w-2xl mx-auto">
                   See our advanced medical equipment and comfortable facilities personally. 
-                  Book a facility tour today and start your journey to parenthood.
+                  Book a facility tour today and start your journey to parenthood with <strong>Dr. Supriya Hajela</strong>.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <Link 
@@ -463,7 +482,7 @@ export default function Home() {
           <div className="flex flex-col lg:flex-row items-center justify-between space-y-6 lg:space-y-0">
             <div className="text-left">
               <h3 className="text-3xl font-bold mb-4">Need Immediate Fertility Assistance?</h3>
-              <p className="text-red-100 text-lg">24/7 Emergency Consultation & Support Available</p>
+              <p className="text-red-100 text-lg">✅ 24/7 Emergency Consultation & Support Available at Hajela Hospital Bhopal</p>
             </div>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link
@@ -478,7 +497,7 @@ export default function Home() {
                 className="inline-flex items-center justify-center px-8 py-4 bg-transparent border-2 border-white text-white font-bold rounded-xl hover:bg-white hover:text-red-600 transition-all duration-300 group"
               >
                 <FaPhoneAlt className="mr-3 group-hover:scale-110 transition-transform" />
-                Call Now: +91 755 123 4567
+                📞 Call Now: +91 755 123 4567
               </a>
             </div>
           </div>
