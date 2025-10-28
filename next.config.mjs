@@ -1,20 +1,18 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  // ✅ SEO OPTIMIZATIONS
+  // Better SEO and Performance
   compress: true,
   poweredByHeader: false,
   generateEtags: false,
   
-  // ✅ IMAGE OPTIMIZATION (Performance)
+  // Image Optimization for SEO
   images: {
     domains: ['your-domain.com'], // Add your domain here
     formats: ['image/webp', 'image/avif'],
     minimumCacheTTL: 60,
-    deviceSizes: [640, 750, 828, 1080, 1200, 1920],
-    imageSizes: [16, 32, 48, 64, 96, 128],
   },
   
-  // ✅ REDIRECTS FOR SEO
+  // Redirects for SEO (example)
   async redirects() {
     return [
       {
@@ -25,7 +23,7 @@ const nextConfig = {
     ];
   },
   
-  // ✅ HEADERS FOR SEO AND SECURITY
+  // Headers for SEO and Security
   async headers() {
     return [
       {
@@ -48,15 +46,7 @@ const nextConfig = {
     ];
   },
   
-  // ✅ BUILD ERROR HANDLING
-  eslint: {
-    ignoreDuringBuilds: true,
-  },
-  typescript: {
-    ignoreBuildErrors: true,
-  },
-  
-  // ✅ REACT STRICT MODE
+  // Enable React Strict Mode for better performance
   reactStrictMode: true,
 };
 
